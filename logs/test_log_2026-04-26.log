@@ -1,0 +1,13 @@
+2026-04-26 20:08:59,559 - INFO - GET Request to https://jsonplaceholder.typicode.com/posts
+2026-04-26 20:08:59,632 - INFO - Response Status: 200
+2026-04-26 20:08:59,632 - INFO - test_get_all_posts passed
+2026-04-26 20:08:59,633 - INFO - GET Request to https://jsonplaceholder.typicode.com/posts
+2026-04-26 20:08:59,684 - INFO - Response Status: 200
+2026-04-26 20:08:59,684 - INFO - test_validate_post_structure passed
+2026-04-26 20:08:59,685 - INFO - GET Request to https://jsonplaceholder.typicode.com/posts/1
+2026-04-26 20:08:59,738 - INFO - Response Status: 200
+2026-04-26 20:08:59,738 - INFO - test_get_post_by_id passed
+2026-04-26 20:08:59,739 - INFO - GET Request to https://jsonplaceholder.typicode.com/posts/999999
+2026-04-26 20:09:00,630 - INFO - Response Status: 404
+2026-04-26 20:09:00,631 - ERROR - test_get_post_invalid_id failed: assert 404 == 200
+ +  where 404 = <Response [404]>.status_code
